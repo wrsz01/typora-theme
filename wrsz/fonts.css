@@ -1,0 +1,44 @@
+/*serif*/
+@font-face {
+  font-family: "Lexend";
+  font-weight: normal;
+  font-style: normal;
+  src: url("./mint/Lexend-Regular.ttf");
+}
+
+@font-face {
+  font-family: "Lexend";
+  font-weight: bold;
+  font-style: normal;
+  src: url("./mint/Lexend-Bold.ttf");
+}
+
+/*monospace*/
+@font-face {
+  font-family: "SourceCodePro";
+  font-weight: normal;
+  font-style: normal;
+  src: local(SourceCodePro), url("./mint/SourceCodePro-Regular.ttf");
+}
+
+/*Chinese*/
+@font-face {
+  font-family: "NotoSansSC";
+  font-weight: normal;
+  font-style: normal;
+  src: url("./mint/NotoSansSC-Regular.otf");
+}
+
+@font-face {
+  font-family: "NotoSansSC";
+  font-weight: bold;
+  font-style: normal;
+  src: url("./mint/NotoSansSC-Bold.otf");
+}
+
+@font-face {
+  font-family: "JetBrainsMono";
+  font-weight: normal;
+  font-style: normal;
+  src: url("./mint/JetBrainsMono-Medium.ttf");
+}
