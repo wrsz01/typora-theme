@@ -75,13 +75,11 @@ body {
 
 #write {
   font-size: 0.95rem;
-  max-width: 850px;
-  margin: 0 auto;
-  margin-top: 1rem;
-  padding: 30px;
-  padding-bottom: 100px;
-  position: static;
+  max-width: 960px;
   width: 100%;
+  margin: 1rem auto 0;
+  padding: 30px 40px 100px;
+  position: static;
 }
 
 #write > ul:first-child,
@@ -2534,4 +2532,38 @@ pre,
 samp,
 tt {
   font-family: var(--font-family);
+}
+
+/* ========== 响应式宽度与细节优化 ========== */
+
+/* 1. 窄屏或半屏分屏时自动收窄左右留白，提高空间利用率 */
+@media (max-width: 900px) {
+  #write {
+    padding: 20px 24px 80px;
+  }
+}
+
+/* 2. 宽屏（如外接显示器）下允许宽表格和代码块适当向外舒展，避免横向滚动条 */
+@media (min-width: 1280px) {
+  #write > .md-fences,
+  #write > figure.md-table {
+    width: 1060px;
+    margin-left: -50px; /* (1060 - 960) / 2，保持视觉居中 */
+  }
+}
+
+/* 3. 修复代码块字体变量被覆盖的问题 */
+code,
+pre,
+samp,
+tt {
+  font-family: var(--code-font-family);
+}
+
+/* 4. 修复原主题搜索框变量名多写一个短横线的笔误 */
+.search-input,
+.search,
+.form-control,
+#file-library-search-input {
+  color: var(--heading-text-color) !important;
 }
