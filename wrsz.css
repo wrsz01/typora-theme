@@ -54,7 +54,7 @@
   /*****************************/
 
   --font-family: "JetBrains Mono", "Lexend", "SourceCodePro", "NotoSansSC";
-  --code-font-family: "JetBrains Mono";
+  --code-font-family: "JetBrains Mono", "NotoSansSC", sans-serif;
   --monospace: "Source Code Pro";
 }
 
@@ -2543,16 +2543,15 @@ tt {
   }
 }
 
-/* 2. 宽屏（如外接显示器）下允许宽表格和代码块适当向外舒展，避免横向滚动条 */
+/* 2. 宽屏下仅允许宽表格适当向外舒展，代码块保持与正文同宽 */
 @media (min-width: 1280px) {
-  #write > .md-fences,
   #write > figure.md-table {
     width: 1060px;
     margin-left: -50px; /* (1060 - 960) / 2，保持视觉居中 */
   }
 }
 
-/* 3. 修复代码块字体变量被覆盖的问题 */
+/* 3. 代码块与行内代码统一使用代码字体变量 */
 code,
 pre,
 samp,
